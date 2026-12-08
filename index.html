@@ -1,325 +1,348 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bizzle Studios - Sales &amp; Promotion Partners</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      padding: 24px 16px;
-      background: #030712;
-      color: #e2e8f0;
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .poster-wrap {
-      width: 100%;
-      max-width: 780px;
-      border-radius: 22px;
-      overflow: hidden;
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.75);
-    }
-    svg { display: block; width: 100%; height: auto; }
-    a { cursor: pointer; }
-    .tool-link:hover .tool-card { fill: #132038; stroke: #475569; }
-    #dmLink:hover rect { filter: brightness(1.12); }
-    #emailLink:hover rect { fill: #10203a; stroke: #7dd3fc; }
-  </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bizzle Studios - Sales &amp; Promotion Partners</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 24px 16px;
+            background: #030712;
+            color: #e2e8f0;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .poster-wrap {
+            width: 100%;
+            max-width: 780px;
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 28px 70px rgba(0, 0, 0, 0.75);
+        }
+
+        svg {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        a {
+            cursor: pointer;
+        }
+
+        .tool-link:hover .tool-card {
+            fill: #132038;
+            stroke: #475569;
+        }
+
+        #dmLink:hover rect {
+            filter: brightness(1.12);
+        }
+
+        #emailLink:hover rect {
+            fill: #10203a;
+            stroke: #7dd3fc;
+        }
+    </style>
 </head>
 <body>
 
-  <div class="poster-wrap">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
-      <defs>
-        <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#050a18" />
-          <stop offset="55%" stop-color="#0b1329" />
-          <stop offset="100%" stop-color="#091926" />
-        </linearGradient>
-        <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stop-color="#38bdf8" />
-          <stop offset="50%" stop-color="#34d399" />
-          <stop offset="100%" stop-color="#a78bfa" />
-        </linearGradient>
-        <linearGradient id="btnGrad" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stop-color="#38bdf8" />
-          <stop offset="100%" stop-color="#10b981" />
-        </linearGradient>
-        <linearGradient id="cardBonusGrad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#06352e" />
-          <stop offset="100%" stop-color="#0a1f2e" />
-        </linearGradient>
-        <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28" />
-          <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
-        </radialGradient>
-        <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
-          <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
-        </radialGradient>
-        <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22" />
-          <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
-        </radialGradient>
-        <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
-          <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.55" />
-        </pattern>
-      </defs>
+    <div class="poster-wrap">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+            <defs>
+                <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#050a18" />
+                    <stop offset="55%" stop-color="#0b1329" />
+                    <stop offset="100%" stop-color="#091926" />
+                </linearGradient>
+                <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#38bdf8" />
+                    <stop offset="50%" stop-color="#34d399" />
+                    <stop offset="100%" stop-color="#a78bfa" />
+                </linearGradient>
+                <linearGradient id="btnGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#38bdf8" />
+                    <stop offset="100%" stop-color="#10b981" />
+                </linearGradient>
+                <linearGradient id="cardBonusGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#06352e" />
+                    <stop offset="100%" stop-color="#0a1f2e" />
+                </linearGradient>
+                <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28" />
+                    <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+                </radialGradient>
+                <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.55" />
+                </pattern>
+            </defs>
 
-      <!-- Rich Multi-Glow Background -->
-      <rect width="1200" height="1200" fill="url(#bgGrad)" />
-      <rect width="1200" height="1200" fill="url(#gridPattern)" />
-      <circle cx="980" cy="170" r="380" fill="url(#glowCyan)" />
-      <circle cx="200" cy="560" r="340" fill="url(#glowEmerald)" />
-      <circle cx="960" cy="980" r="360" fill="url(#glowPurple)" />
+            <!-- Rich Multi-Glow Background -->
+            <rect width="1200" height="1200" fill="url(#bgGrad)" />
+            <rect width="1200" height="1200" fill="url(#gridPattern)" />
+            <circle cx="980" cy="170" r="380" fill="url(#glowCyan)" />
+            <circle cx="200" cy="560" r="340" fill="url(#glowEmerald)" />
+            <circle cx="960" cy="980" r="360" fill="url(#glowPurple)" />
 
-      <!-- Decorative Diagonal Beams & HUD Shapes -->
-      <polygon points="720,0 880,0 560,1200 400,1200" fill="#38bdf8" opacity="0.03" />
-      <polygon points="940,0 1040,0 720,1200 620,1200" fill="#10b981" opacity="0.03" />
-      <circle cx="1120" cy="390" r="4" fill="#38bdf8" opacity="0.6" />
-      <circle cx="1095" cy="405" r="2.5" fill="#34d399" opacity="0.6" />
-      <circle cx="52" cy="410" r="3.5" fill="#a78bfa" opacity="0.6" />
+            <!-- Decorative Diagonal Beams & HUD Shapes -->
+            <polygon points="720,0 880,0 560,1200 400,1200" fill="#38bdf8" opacity="0.03" />
+            <polygon points="940,0 1040,0 720,1200 620,1200" fill="#10b981" opacity="0.03" />
+            <circle cx="1120" cy="390" r="4" fill="#38bdf8" opacity="0.6" />
+            <circle cx="1095" cy="405" r="2.5" fill="#34d399" opacity="0.6" />
+            <circle cx="52" cy="410" r="3.5" fill="#a78bfa" opacity="0.6" />
 
-      <!-- Outer Frame & Corner Brackets -->
-      <rect x="26" y="26" width="1148" height="1148" rx="28" fill="none" stroke="#1e293b" stroke-width="2" />
-      <path d="M 26 74 L 26 54 Q 26 26 54 26 L 74 26" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
-      <path d="M 1126 26 L 1146 26 Q 1174 26 1174 54 L 1174 74" fill="none" stroke="#10b981" stroke-width="4" stroke-linecap="round" />
-      <path d="M 26 1126 L 26 1146 Q 26 1174 54 1174 L 74 1174" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round" />
-      <path d="M 1126 1174 L 1146 1174 Q 1174 1174 1174 1146 L 1174 1126" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+            <!-- Outer Frame & Corner Brackets -->
+            <rect x="26" y="26" width="1148" height="1148" rx="28" fill="none" stroke="#1e293b" stroke-width="2" />
+            <path d="M 26 74 L 26 54 Q 26 26 54 26 L 74 26" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+            <path d="M 1126 26 L 1146 26 Q 1174 26 1174 54 L 1174 74" fill="none" stroke="#10b981" stroke-width="4" stroke-linecap="round" />
+            <path d="M 26 1126 L 26 1146 Q 26 1174 54 1174 L 74 1174" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round" />
+            <path d="M 1126 1174 L 1146 1174 Q 1174 1174 1174 1146 L 1174 1126" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
 
-      <!-- Top Header Badges -->
-      <rect x="68" y="54" width="415" height="42" rx="21" fill="#0f2942" stroke="#38bdf8" stroke-width="1.5" />
-      <circle cx="94" cy="75" r="6" fill="#38bdf8" />
-      <text x="112" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1.8" fill="#7dd3fc">
-        BIZZLE STUDIOS • ASSET STORE
-      </text>
+            <!-- Top Header Badges -->
+            <rect x="68" y="54" width="415" height="42" rx="21" fill="#0f2942" stroke="#38bdf8" stroke-width="1.5" />
+            <circle cx="94" cy="75" r="6" fill="#38bdf8" />
+            <text x="112" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1.8" fill="#7dd3fc">
+                BIZZLE STUDIOS • ASSET STORE
+            </text>
 
-      <rect x="688" y="54" width="196" height="42" rx="21" fill="#2d1606" stroke="#f59e0b" stroke-width="1.5" />
-      <text x="786" y="81" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#fbbf24">
-        🔥 HIRING NOW
-      </text>
+            <rect x="688" y="54" width="196" height="42" rx="21" fill="#2d1606" stroke="#f59e0b" stroke-width="1.5" />
+            <text x="786" y="81" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#fbbf24">
+                🔥 HIRING NOW
+            </text>
 
-      <rect x="898" y="54" width="234" height="42" rx="21" fill="#052e2b" stroke="#10b981" stroke-width="1.5" />
-      <text x="1015" y="81" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#34d399">
-        🌍 REMOTE • GLOBAL
-      </text>
+            <rect x="898" y="54" width="234" height="42" rx="21" fill="#052e2b" stroke="#10b981" stroke-width="1.5" />
+            <text x="1015" y="81" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#34d399">
+                🌍 REMOTE • GLOBAL
+            </text>
 
-      <!-- Hero Left: Headline -->
-      <text x="68" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="3" fill="#94a3b8">
-        WE'RE LOOKING FOR
-      </text>
-      <text x="68" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="900" fill="#ffffff">
-        SALES &amp; PROMOTION
-      </text>
-      <text x="68" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="900" fill="url(#titleGrad)">
-        PARTNERS
-      </text>
-      <text x="68" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#cbd5e1">
-        Pitch Game Studios &amp; Indie Devs • No Video Tutorials Needed
-      </text>
+            <!-- Hero Left: Headline -->
+            <text x="68" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="3" fill="#94a3b8">
+                WE'RE LOOKING FOR
+            </text>
+            <text x="68" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="900" fill="#ffffff">
+                SALES &amp; PROMOTION
+            </text>
+            <text x="68" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="900" fill="url(#titleGrad)">
+                PARTNERS
+            </text>
+            <text x="68" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#cbd5e1">
+                Pitch Game Studios &amp; Indie Devs • No Video Tutorials Needed
+            </text>
 
-      <!-- Hero Right: Earning Highlight Widget -->
-      <rect x="768" y="116" width="364" height="222" rx="20" fill="#0c1930" stroke="#38bdf8" stroke-width="2" />
-      <rect x="768" y="116" width="364" height="8" rx="4" fill="url(#btnGrad)" />
-      <text x="794" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2" fill="#38bdf8">
-        EARNING POTENTIAL
-      </text>
-      <text x="794" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="900" fill="#34d399">
-        UP TO $12.39
-      </text>
-      <text x="794" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#cbd5e1">
-        per unit at normal price (30% tier)
-      </text>
-      <line x1="794" y1="254" x2="1106" y2="254" stroke="#1e3a5f" stroke-width="1.5" />
-      <rect x="794" y="272" width="148" height="44" rx="12" fill="#0f2942" stroke="#38bdf8" stroke-width="1" />
-      <text x="868" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#7dd3fc">
-        ∞ NO CAP
-      </text>
-      <rect x="954" y="272" width="152" height="44" rx="12" fill="#1f172e" stroke="#a78bfa" stroke-width="1" />
-      <text x="1030" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#ddd6fe">
-        ⚡ FLEXIBLE
-      </text>
+            <!-- Hero Right: Earning Highlight Widget -->
+            <rect x="768" y="116" width="364" height="222" rx="20" fill="#0c1930" stroke="#38bdf8" stroke-width="2" />
+            <rect x="794" y="128" width="312" height="5" rx="2.5" fill="url(#btnGrad)" />
+            <text x="794" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2" fill="#38bdf8">
+                BONUS COMMISSION RULE
+            </text>
+            <text x="794" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="900" fill="#34d399">
+                <tspan fill="#38bdf8">20%</tspan> <tspan fill="#ffffff">→</tspan> 30%
+            </text>
+            <text x="794" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#cbd5e1">
+                50+ units per package = +10% bonus
+            </text>
+            <line x1="794" y1="254" x2="1106" y2="254" stroke="#1e3a5f" stroke-width="1.5" />
+            <rect x="794" y="272" width="148" height="44" rx="12" fill="#0f2942" stroke="#38bdf8" stroke-width="1" />
+            <text x="868" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#7dd3fc">
+                ∞ NO CAP
+            </text>
+            <rect x="954" y="272" width="152" height="44" rx="12" fill="#1f172e" stroke="#a78bfa" stroke-width="1" />
+            <text x="1030" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#ddd6fe">
+                ⚡ FLEXIBLE
+            </text>
 
-      <!-- 4 Perks Pills Strip -->
-      <rect x="68" y="356" width="254" height="38" rx="19" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
-      <text x="195" y="381" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">
-        ✓ Great Communicator
-      </text>
-      <rect x="338" y="356" width="254" height="38" rx="19" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
-      <text x="465" y="381" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">
-        ✓ B2B Studio Outreach
-      </text>
-      <rect x="608" y="356" width="254" height="38" rx="19" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
-      <text x="735" y="381" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">
-        ✓ Demo Info Provided
-      </text>
-      <rect x="878" y="356" width="254" height="38" rx="19" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
-      <text x="1005" y="381" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">
-        ✓ Zero Upfront Cost
-      </text>
+            <!-- 4 Perks Pills Strip -->
+            <rect x="68" y="356" width="254" height="38" rx="19" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+            <text x="195" y="381" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">
+                ✓ Great Communicator
+            </text>
+            <rect x="338" y="356" width="254" height="38" rx="19" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+            <text x="465" y="381" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">
+                ✓ B2B Studio Outreach
+            </text>
+            <rect x="608" y="356" width="254" height="38" rx="19" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+            <text x="735" y="381" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">
+                ✓ Demo Info Provided
+            </text>
+            <rect x="878" y="356" width="254" height="38" rx="19" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+            <text x="1005" y="381" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">
+                ✓ Zero Upfront Cost
+            </text>
 
-      <!-- 3 Commission Cards -->
-      <rect x="68" y="414" width="340" height="142" rx="18" fill="#0f1f38" stroke="#38bdf8" stroke-width="2" />
-      <rect x="94" y="430" width="150" height="24" rx="12" fill="#172554" />
-      <text x="169" y="446" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1" fill="#7dd3fc">
-        STANDARD TIER
-      </text>
-      <text x="94" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="900" fill="#38bdf8">20%</text>
-      <text x="196" y="495" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#ffffff">Rev-Share</text>
-      <text x="94" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">Under 50 units/mo per tool • Net sale</text>
+            <!-- 3 Commission Cards -->
+            <rect x="68" y="414" width="340" height="142" rx="18" fill="#0f1f38" stroke="#38bdf8" stroke-width="2" />
+            <rect x="94" y="430" width="150" height="24" rx="12" fill="#172554" />
+            <text x="169" y="446" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1" fill="#7dd3fc">
+                STANDARD TIER
+            </text>
+            <text x="94" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="900" fill="#38bdf8">20%</text>
+            <text x="196" y="495" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#ffffff">Rev-Share</text>
+            <text x="94" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">Under 50 units/mo per tool • Net sale</text>
 
-      <rect x="430" y="414" width="340" height="142" rx="18" fill="url(#cardBonusGrad)" stroke="#34d399" stroke-width="2.5" />
-      <rect x="456" y="430" width="176" height="24" rx="12" fill="#065f46" />
-      <text x="544" y="446" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1" fill="#6ee7b7">
-        ★ BONUS TIER (+10%)
-      </text>
-      <text x="456" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="900" fill="#34d399">30%</text>
-      <text x="558" y="495" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#ffffff">At 50+ Units</text>
-      <text x="456" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">50+ units/mo per individual tool</text>
+            <rect x="430" y="414" width="340" height="142" rx="18" fill="url(#cardBonusGrad)" stroke="#34d399" stroke-width="2.5" />
+            <rect x="456" y="430" width="176" height="24" rx="12" fill="#065f46" />
+            <text x="544" y="446" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1" fill="#6ee7b7">
+                ★ BONUS TIER (+10%)
+            </text>
+            <text x="456" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="900" fill="#34d399">30%</text>
+            <text x="558" y="495" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#ffffff">At 50+ Units</text>
+            <text x="456" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">50+ units/mo per individual tool</text>
 
-      <rect x="792" y="414" width="340" height="142" rx="18" fill="#1b1429" stroke="#f59e0b" stroke-width="2" />
-      <rect x="818" y="430" width="166" height="24" rx="12" fill="#451a03" />
-      <text x="901" y="446" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1" fill="#fcd34d">
-        PERFORMANCE PAY
-      </text>
-      <text x="818" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="900" fill="#fbbf24">100%</text>
-      <text x="934" y="495" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#ffffff">Commission</text>
-      <text x="818" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">Payout notice by the 15th • No sales = $0</text>
+            <rect x="792" y="414" width="340" height="142" rx="18" fill="#1b1429" stroke="#f59e0b" stroke-width="2" />
+            <rect x="818" y="430" width="166" height="24" rx="12" fill="#451a03" />
+            <text x="901" y="446" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1" fill="#fcd34d">
+                PERFORMANCE PAY
+            </text>
+            <text x="818" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="900" fill="#fbbf24">100%</text>
+            <text x="934" y="495" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#ffffff">Commission</text>
+            <text x="818" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#94a3b8">Payout notice by the 15th • No sales = $0</text>
 
-      <!-- Tools Section Header -->
-      <text x="68" y="596" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="2" fill="#94a3b8">
-        FEATURED UNITY ASSET STORE TOOLS TO PROMOTE
-      </text>
-      <line x1="600" y1="590" x2="1132" y2="590" stroke="#1e293b" stroke-width="2" />
+            <!-- Tools Section Header -->
+            <text x="68" y="596" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="2" fill="#94a3b8">
+                FEATURED UNITY ASSET STORE TOOLS TO PROMOTE
+            </text>
+            <line x1="600" y1="590" x2="1132" y2="590" stroke="#1e293b" stroke-width="2" />
 
-      <!-- Tool 1 -->
-      <a class="tool-link" href="https://assetstore.unity.com/packages/tools/visual-scripting/dialogue-graph-toolkit-pro-426000" target="_blank" rel="noopener noreferrer">
-        <rect class="tool-card" x="68" y="616" width="1064" height="102" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
-        <rect x="84" y="629" width="118" height="76" rx="10" fill="#071122" stroke="#1e3a5f" stroke-width="1.5" />
-        <rect x="94" y="639" width="38" height="16" rx="4" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5" />
-        <rect x="148" y="658" width="44" height="16" rx="4" fill="#78350f" stroke="#f59e0b" stroke-width="1.5" />
-        <rect x="104" y="680" width="42" height="16" rx="4" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
-        <path d="M 132 647 C 142 647, 138 666, 148 666" fill="none" stroke="#38bdf8" stroke-width="2" />
-        <path d="M 148 666 C 128 666, 132 688, 146 688" fill="none" stroke="#f59e0b" stroke-width="1.5" />
-        <text x="220" y="656" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">
-          Dialogue Graph Toolkit Pro
-        </text>
-        <text x="220" y="684" font-family="Segoe UI, Arial, sans-serif" font-size="16.5" fill="#94a3b8">
-          Visual Node Dialogue &amp; TextMeshPro Engine for RPG &amp; Story Games
-        </text>
-        <text x="220" y="707" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">
-          ★ Popular Niche: RPG, Visual Novel &amp; Education Studios
-        </text>
-        <rect x="814" y="634" width="294" height="66" rx="14" fill="#132247" stroke="#38bdf8" stroke-width="1.5" />
-        <text x="961" y="657" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1" fill="#38bdf8">
-          -30% OFF NEW RELEASE
-        </text>
-        <text x="961" y="686" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900" fill="#ffffff">
-          $34.99 <tspan font-size="16" font-weight="600" fill="#94a3b8">- $49.99</tspan>
-        </text>
-      </a>
+            <!-- Tool 1 -->
+            <a class="tool-link" href="https://assetstore.unity.com/packages/tools/visual-scripting/dialogue-graph-toolkit-pro-426000" target="_blank" rel="noopener noreferrer">
+                <rect class="tool-card" x="68" y="616" width="1064" height="102" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+                <rect x="84" y="629" width="118" height="76" rx="10" fill="#071122" stroke="#1e3a5f" stroke-width="1.5" />
+                <rect x="94" y="639" width="38" height="16" rx="4" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5" />
+                <rect x="148" y="658" width="44" height="16" rx="4" fill="#78350f" stroke="#f59e0b" stroke-width="1.5" />
+                <rect x="104" y="680" width="42" height="16" rx="4" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+                <path d="M 132 647 C 142 647, 138 666, 148 666" fill="none" stroke="#38bdf8" stroke-width="2" />
+                <path d="M 148 666 C 128 666, 132 688, 146 688" fill="none" stroke="#f59e0b" stroke-width="1.5" />
+                <text x="220" y="656" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">
+                    Dialogue Graph Toolkit Pro
+                </text>
+                <text x="220" y="684" font-family="Segoe UI, Arial, sans-serif" font-size="16.5" fill="#94a3b8">
+                    Visual Node Dialogue &amp; TextMeshPro Engine for RPG &amp; Story Games
+                </text>
+                <text x="220" y="707" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">
+                    ★ Popular Niche: RPG, Visual Novel &amp; Education Studios
+                </text>
+                <rect x="814" y="634" width="294" height="66" rx="14" fill="#132247" stroke="#38bdf8" stroke-width="1.5" />
+                <text x="961" y="657" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1" fill="#38bdf8">
+                    -30% OFF NEW RELEASE
+                </text>
+                <text x="961" y="686" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900" fill="#ffffff">
+                    $34.99 <tspan font-size="16" font-weight="600" fill="#94a3b8">- $49.99</tspan>
+                </text>
+            </a>
 
-      <!-- Tool 2 -->
-      <a class="tool-link" href="https://assetstore.unity.com/packages/tools/level-design/autohlod-pro-enterprise-mesh-lod-studio-418250" target="_blank" rel="noopener noreferrer">
-        <rect class="tool-card" x="68" y="732" width="1064" height="102" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
-        <rect x="84" y="745" width="118" height="76" rx="10" fill="#041c1a" stroke="#0f766e" stroke-width="1.5" />
-        <polygon points="143,754 176,770 176,800 143,814" fill="#10b981" opacity="0.35" stroke="#34d399" stroke-width="2" />
-        <polygon points="143,754 110,770 110,800 143,814" fill="none" stroke="#38bdf8" stroke-width="1.8" />
-        <line x1="110" y1="770" x2="143" y2="784" stroke="#38bdf8" stroke-width="1.4" />
-        <line x1="143" y1="784" x2="176" y2="770" stroke="#34d399" stroke-width="1.4" />
-        <line x1="143" y1="754" x2="143" y2="814" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
-        <text x="220" y="772" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">
-          AutoHLOD Pro
-        </text>
-        <text x="220" y="800" font-family="Segoe UI, Arial, sans-serif" font-size="16.5" fill="#94a3b8">
-          Enterprise Mesh &amp; LOD Optimization Studio for 3D, VR &amp; Mobile
-        </text>
-        <text x="220" y="823" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#34d399">
-          🚀 Highest Commission: Up to $12.39/sale at normal price
-        </text>
-        <rect x="814" y="750" width="294" height="66" rx="14" fill="#052e2b" stroke="#10b981" stroke-width="1.5" />
-        <text x="961" y="773" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1" fill="#34d399">
-          -50% OFF NEW RELEASE
-        </text>
-        <text x="961" y="802" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900" fill="#ffffff">
-          $29.50 <tspan font-size="16" font-weight="600" fill="#94a3b8">- $59.00</tspan>
-        </text>
-      </a>
+            <!-- Tool 2 -->
+            <a class="tool-link" href="https://assetstore.unity.com/packages/tools/level-design/autohlod-pro-enterprise-mesh-lod-studio-418250" target="_blank" rel="noopener noreferrer">
+                <rect class="tool-card" x="68" y="732" width="1064" height="102" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+                <rect x="84" y="745" width="118" height="76" rx="10" fill="#041c1a" stroke="#0f766e" stroke-width="1.5" />
+                <polygon points="143,754 176,770 176,800 143,814" fill="#10b981" opacity="0.35" stroke="#34d399" stroke-width="2" />
+                <polygon points="143,754 110,770 110,800 143,814" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+                <line x1="110" y1="770" x2="143" y2="784" stroke="#38bdf8" stroke-width="1.4" />
+                <line x1="143" y1="784" x2="176" y2="770" stroke="#34d399" stroke-width="1.4" />
+                <line x1="143" y1="754" x2="143" y2="814" stroke="#ffffff" stroke-width="1.5" opacity="0.6" />
+                <text x="220" y="772" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">
+                    AutoHLOD Pro
+                </text>
+                <text x="220" y="800" font-family="Segoe UI, Arial, sans-serif" font-size="16.5" fill="#94a3b8">
+                    Enterprise Mesh &amp; LOD Optimization Studio for 3D, VR &amp; Mobile
+                </text>
+                <text x="220" y="823" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#34d399">
+                    🚀 High-Value Tool: Ideal for 3D Studios &amp; Tech Leads
+                </text>
+                <rect x="814" y="750" width="294" height="66" rx="14" fill="#052e2b" stroke="#10b981" stroke-width="1.5" />
+                <text x="961" y="773" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1" fill="#34d399">
+                    -50% OFF NEW RELEASE
+                </text>
+                <text x="961" y="802" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900" fill="#ffffff">
+                    $29.50 <tspan font-size="16" font-weight="600" fill="#94a3b8">- $59.00</tspan>
+                </text>
+            </a>
 
-      <!-- Tool 3 -->
-      <a class="tool-link" href="https://assetstore.unity.com/packages/tools/audio/audio-to-code-generator-indie-edition-407658" target="_blank" rel="noopener noreferrer">
-        <rect class="tool-card" x="68" y="848" width="1064" height="102" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
-        <rect x="84" y="861" width="118" height="76" rx="10" fill="#160b2e" stroke="#6d28d9" stroke-width="1.5" />
-        <rect x="100" y="894" width="7" height="22" rx="3.5" fill="#a78bfa" />
-        <rect x="113" y="878" width="7" height="38" rx="3.5" fill="#38bdf8" />
-        <rect x="126" y="870" width="7" height="46" rx="3.5" fill="#34d399" />
-        <rect x="139" y="884" width="7" height="32" rx="3.5" fill="#a78bfa" />
-        <text x="155" y="904" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="900" fill="#ddd6fe">{C#}</text>
-        <text x="220" y="888" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">
-          Audio To Code Generator
-        </text>
-        <text x="220" y="916" font-family="Segoe UI, Arial, sans-serif" font-size="16.5" fill="#94a3b8">
-          Procedural Audio in Pure C# with Zero .WAV Files
-        </text>
-        <text x="220" y="939" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#c4b5fd">
-          ⚡ Easy Close: Affordable $19 Indie Favorite
-        </text>
-        <rect x="916" y="866" width="192" height="66" rx="14" fill="#2e1065" stroke="#a78bfa" stroke-width="1.5" />
-        <text x="1012" y="889" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1" fill="#c4b5fd">
-          INDIE EDITION
-        </text>
-        <text x="1012" y="918" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="900" fill="#ffffff">
-          $19.00
-        </text>
-      </a>
+            <!-- Tool 3 -->
+            <a class="tool-link" href="https://assetstore.unity.com/packages/tools/audio/audio-to-code-generator-indie-edition-407658" target="_blank" rel="noopener noreferrer">
+                <rect class="tool-card" x="68" y="848" width="1064" height="102" rx="18" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+                <rect x="84" y="861" width="118" height="76" rx="10" fill="#160b2e" stroke="#6d28d9" stroke-width="1.5" />
+                <rect x="100" y="894" width="7" height="22" rx="3.5" fill="#a78bfa" />
+                <rect x="113" y="878" width="7" height="38" rx="3.5" fill="#38bdf8" />
+                <rect x="126" y="870" width="7" height="46" rx="3.5" fill="#34d399" />
+                <rect x="139" y="884" width="7" height="32" rx="3.5" fill="#a78bfa" />
+                <text x="155" y="904" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="900" fill="#ddd6fe">{C#}</text>
+                <text x="220" y="888" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">
+                    Audio To Code Generator
+                </text>
+                <text x="220" y="916" font-family="Segoe UI, Arial, sans-serif" font-size="16.5" fill="#94a3b8">
+                    Procedural Audio in Pure C# with Zero .WAV Files
+                </text>
+                <text x="220" y="939" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#c4b5fd">
+                    ⚡ Easy Close: Affordable $19 Indie Favorite
+                </text>
+                <rect x="916" y="866" width="192" height="66" rx="14" fill="#2e1065" stroke="#a78bfa" stroke-width="1.5" />
+                <text x="1012" y="889" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1" fill="#c4b5fd">
+                    INDIE EDITION
+                </text>
+                <text x="1012" y="918" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="900" fill="#ffffff">
+                    $19.00
+                </text>
+            </a>
 
-      <!-- Bottom SOP & Dual CTA Section -->
-      <rect x="68" y="968" width="1064" height="178" rx="22" fill="#0c1930" stroke="#1e3a5f" stroke-width="2" />
-      <text x="100" y="1004" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.8" fill="#38bdf8">
-        TRANSPARENT 3-STEP WORKFLOW
-      </text>
+            <!-- Bottom SOP & Dual CTA Section -->
+            <rect x="68" y="968" width="1064" height="178" rx="22" fill="#0c1930" stroke="#1e3a5f" stroke-width="2" />
+            <text x="100" y="1004" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.8" fill="#38bdf8">
+                TRANSPARENT 3-STEP WORKFLOW
+            </text>
 
-      <rect x="100" y="1020" width="150" height="40" rx="10" fill="#132644" stroke="#38bdf8" stroke-width="1" />
-      <text x="175" y="1045" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">1. Log Leads</text>
-      <text x="262" y="1046" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">→</text>
+            <rect x="100" y="1020" width="150" height="40" rx="10" fill="#132644" stroke="#38bdf8" stroke-width="1" />
+            <text x="175" y="1045" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">1. Log Leads</text>
+            <text x="262" y="1046" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#38bdf8">→</text>
 
-      <rect x="284" y="1020" width="218" height="40" rx="10" fill="#132644" stroke="#38bdf8" stroke-width="1" />
-      <text x="393" y="1045" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">2. Share Unity Invoice</text>
-      <text x="514" y="1046" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#34d399">→</text>
+            <rect x="284" y="1020" width="218" height="40" rx="10" fill="#132644" stroke="#38bdf8" stroke-width="1" />
+            <text x="393" y="1045" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">2. Share Unity Invoice</text>
+            <text x="514" y="1046" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#34d399">→</text>
 
-      <rect x="536" y="1020" width="176" height="40" rx="10" fill="#06352e" stroke="#10b981" stroke-width="1" />
-      <text x="624" y="1045" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#6ee7b7">3. Paid by 15th</text>
+            <rect x="536" y="1020" width="176" height="40" rx="10" fill="#06352e" stroke="#10b981" stroke-width="1" />
+            <text x="624" y="1045" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#6ee7b7">3. Paid by 15th</text>
 
-      <text x="100" y="1092" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#94a3b8">
-        Verified in Unity Publisher Portal • No sales in a month = no payout
-      </text>
-      <text x="100" y="1120" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#cbd5e1">
-        Full product sheets &amp; demo links provided — zero technical setup needed
-      </text>
+            <text x="100" y="1092" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#94a3b8">
+                Verified in Unity Publisher Portal • No sales in a month = no payout
+            </text>
+            <text x="100" y="1120" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#cbd5e1">
+                Full product sheets &amp; demo links provided — zero technical setup needed
+            </text>
 
-      <!-- Dual CTA Buttons -->
-      <a id="dmLink" href="https://www.linkedin.com/in/bizzle-studios/" target="_blank" rel="noopener noreferrer">
-        <rect x="786" y="992" width="318" height="62" rx="31" fill="url(#btnGrad)" />
-        <text x="945" y="1030" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="900" fill="#05101e">
-          DM ON LINKEDIN →
-        </text>
-      </a>
+            <!-- Dual CTA Buttons -->
+            <a id="dmLink" href="https://www.linkedin.com/in/bizzle-studios/" target="_blank" rel="noopener noreferrer">
+                <rect x="786" y="992" width="318" height="62" rx="31" fill="url(#btnGrad)" />
+                <text x="945" y="1030" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="900" fill="#05101e">
+                    DM ON LINKEDIN →
+                </text>
+            </a>
 
-      <a id="emailLink" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bizzlestudios123@gmail.com&amp;su=Sales%20Partner%20Application%20-%20Bizzle%20Studios" target="_blank" rel="noopener noreferrer">
-        <rect x="786" y="1068" width="318" height="52" rx="26" fill="#091324" stroke="#38bdf8" stroke-width="1.8" />
-        <rect x="812" y="1087" width="20" height="14" rx="2" fill="none" stroke="#7dd3fc" stroke-width="1.8" />
-        <path d="M 812 1088 L 822 1096 L 832 1088" fill="none" stroke="#7dd3fc" stroke-width="1.8" />
-        <text x="842" y="1100" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#7dd3fc">
-          bizzlestudios123@gmail.com
-        </text>
-      </a>
-    </svg>
-  </div>
+            <a id="emailLink" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bizzlestudios123@gmail.com&amp;su=Sales%20Partner%20Application%20-%20Bizzle%20Studios" target="_blank" rel="noopener noreferrer">
+                <rect x="786" y="1068" width="318" height="52" rx="26" fill="#091324" stroke="#38bdf8" stroke-width="1.8" />
+                <rect x="812" y="1087" width="20" height="14" rx="2" fill="none" stroke="#7dd3fc" stroke-width="1.8" />
+                <path d="M 812 1088 L 822 1096 L 832 1088" fill="none" stroke="#7dd3fc" stroke-width="1.8" />
+                <text x="842" y="1100" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#7dd3fc">
+                    bizzlestudios123@gmail.com
+                </text>
+            </a>
+        </svg>
+    </div>
 
 </body>
 </html>
